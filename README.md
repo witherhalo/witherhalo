@@ -29,8 +29,9 @@
 > <p>Gift me Lawrie/Skye ponies and I'll kiss you on the lips(/nsrs)</p>
 > <p>I go by witherhalo on all apps and sites!!!</p>
 
-me and [bro](https://github.com/MASTEROFMETAL) trust/platonic
-<img width="685" height="411" alt="deadpool-spiderman" src="https://github.com/user-attachments/assets/bdc40e20-7b8c-4449-a81d-9f1db81f758b" />
+me and [bro](https://github.com/MASTEROFMETAL) trust
+<img width="498" height="312" alt="bs-damian-brawl-stars" src="https://github.com/user-attachments/assets/5fb5ce9f-3a42-4691-b0d5-1550217ae941" />
+
 
 
 
