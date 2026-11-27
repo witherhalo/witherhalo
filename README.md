@@ -30,7 +30,7 @@
 > <p>I go by witherhalo on all apps and sites!!!</p>
 
 me and [bro](https://github.com/MASTEROFMETAL) trust
-<img width="498" height="312" alt="bs-damian-brawl-stars" src="https://github.com/user-attachments/assets/5fb5ce9f-3a42-4691-b0d5-1550217ae941" />
+<img width="600" height="400" alt="bs-damian-brawl-stars" src="https://github.com/user-attachments/assets/5fb5ce9f-3a42-4691-b0d5-1550217ae941" />
 
 
 
