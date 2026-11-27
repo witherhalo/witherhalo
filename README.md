@@ -29,8 +29,8 @@
 > <p>Gift me Lawrie/Skye ponies and I'll kiss you on the lips(/nsrs)</p>
 > <p>I go by witherhalo on all apps and sites!!!</p>
 
-me and [bro](https://github.com/MASTEROFMETAL) trust
-<img width="600" height="400" alt="bs-damian-brawl-stars" src="https://github.com/user-attachments/assets/5fb5ce9f-3a42-4691-b0d5-1550217ae941" />
+<p>me and [bro](https://github.com/MASTEROFMETAL) trust</p>
+<p><img width="600" height="400" alt="bs-damian-brawl-stars" src="https://github.com/user-attachments/assets/5fb5ce9f-3a42-4691-b0d5-1550217ae941" /></p>
 
 
 
