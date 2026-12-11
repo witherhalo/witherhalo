@@ -9,6 +9,8 @@
 <small>*this is all copypasted from my lawrie page cus im a lazy bum*</small></br>
 [@1retsxnarp](https://github.com/1retsxnarp) HI ACE ILYY (we are the [duo](https://github.com/pt-friendships) for real)
 
+.˚❆ .˚ Color my <a href="https://colormytree.me/2026/01KBA0SW5404Y9Y3FKK5VCBSYQ">tree</a> <img width="31" height="30" alt="image" src="https://github.com/user-attachments/assets/6445a381-f34e-45d5-8fe4-f68a3672325b" />
+
 <div align= center>
   
 # ABOUT ME
