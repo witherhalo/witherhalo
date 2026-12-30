@@ -43,7 +43,7 @@ me and [bro](https://github.com/MASTEROFMETAL) trust
 <details>
  <summary>PONY TOWN</summary>
   <p>I am mostly Offtab/AFK so please w2i, and even then please expect slow/late responses</p>
-  <p>I am usually at the Brawl Stars area with my friends/party and occasionally outside the Bakery</p>
+  <p>I am usually seen at the Brawl Stars area, around/outside Bakery, or just wandering around the map w friends</p>
   <p>C+H heavily encouraged, even if not stated! I love cudpiles and cuds <3 but please ask if I'm with my friends, C+H+K is welcome aswell <3</p>
   <p>Do not cover my pony at all if it's not for cuddle purposes, unless you're my friend.</p>
   <p>The busy status does not mean anything, always feel free to interact unless stated otherwise!!</p>
@@ -57,7 +57,6 @@ me and [bro](https://github.com/MASTEROFMETAL) trust
  <p>I occasionally make kys/kms jokes with people I'm comfortable with, please lmk if you're uncomfy with that so I don't use them around you!</p>
  <p>I'm a pretty understanding person so please let me know if im bothering you or making you uncomfortable in any way</p>
  <p>I lack sympathy, please try not to vent/rant to me as I am not good with this stuff (unless friends, ill try my best < / 3)</p>
-  <p>I am not comfortable with insults, even if as a joke, unless you're my friend</p>
   <p>Me typing in lowercase is mostly a typing quirk, not me trying to be dry or rude towards you</p>
   <p>I may come off as awkward towards people I just met, but I promise I am very nice once you get to know me <3</p>
   <p>I am not a good responder, but I love listening to other people talk</p>
